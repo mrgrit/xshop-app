@@ -1,0 +1,14 @@
+body { margin: 0; font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; color: #16191f; background: #f2f3f3; }
+header { display: flex; align-items: center; gap: 24px; padding: 14px 32px; background: #232f3e; color: #fff; }
+header a { color: #fff; text-decoration: none; }
+.brand { font-size: 22px; font-weight: 700; }
+.logo { width: 20px; height: 20px; margin-right: 6px; vertical-align: -3px; }
+.server { padding: 4px 10px; border-radius: 4px; background: #ff9900; color: #16191f; font-weight: 700; }
+nav { margin-left: auto; display: flex; gap: 18px; align-items: center; }
+main { max-width: 880px; margin: 32px auto; padding: 24px 32px; background: #fff; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px; border-bottom: 1px solid #e9ebed; text-align: left; }
+.price { text-align: right; }
+.error { color: #d91515; }
+form.login { display: grid; gap: 12px; max-width: 320px; }
+footer { text-align: center; color: #5f6b7a; font-size: 13px; padding-bottom: 24px; }
